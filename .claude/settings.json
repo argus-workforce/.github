@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "argus-workforce": {
+      "source": {
+        "source": "github",
+        "repo": "argus-workforce/config"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "argus-conventions@argus-workforce": true
+  }
+}
